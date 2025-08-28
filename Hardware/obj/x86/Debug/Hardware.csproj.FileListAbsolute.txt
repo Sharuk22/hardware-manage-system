@@ -1,0 +1,141 @@
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\bin\Debug\Hardware.exe
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\bin\Debug\Hardware.pdb
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+c:\users\my\documents\visual studio 2010\Projects\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\MY\Desktop\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\MY\Desktop\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\2012\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\hardware project\new interface\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\New folder\2012\hardware project\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\New folder\new interface - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\New folder\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\New folder\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\Hardware_Shop_Management_System-main\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\New folder\2012\ABCDEF\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\bin\Debug\Hardware.exe.config
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\bin\Debug\Hardware.exe
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\bin\Debug\Hardware.pdb
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+C:\Users\USER\Desktop\new interface - Copy - Copy - Copy - Copy (2)\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
+D:\Hardware\Hardware\bin\Debug\Hardware.exe.config
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.exe
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.pdb
+D:\Hardware\Hardware\bin\Debug\Hardware.exe
+D:\Hardware\Hardware\bin\Debug\Hardware.pdb
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.csprojResolveAssemblyReference.cache
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.Billing.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.categories.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.customer.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.Items.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.Login.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.Properties.Resources.resources
+D:\Hardware\Hardware\obj\x86\Debug\Hardware.csproj.GenerateResource.Cache
